@@ -3,7 +3,7 @@
 #include <cstdint>
 #include <string>
 
-#include "WavFile.h"
+#include "../common/WavFile.h"
 #include "Delay.h"
 
 int main(int argc, char* argv[]) {
